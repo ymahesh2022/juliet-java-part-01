@@ -1,0 +1,2200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<container>
+<testcase>
+    <file path="CWE111_Unsafe_JNI__console_01.java">
+      <flaw line="55" name="CWE-111: Direct Use of Unsafe JNI"/>
+    </file>
+    <file path="JNITest.dll"/>
+    <file path="libJNITest.so"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_01.java">
+      <flaw line="33" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="39" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_02.java">
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_03.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_04.java">
+      <flaw line="41" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_05.java">
+      <flaw line="41" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_06.java">
+      <flaw line="39" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_07.java">
+      <flaw line="39" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_08.java">
+      <flaw line="62" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="47" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_09.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_10.java">
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_11.java">
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_12.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="50" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_13.java">
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_14.java">
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_15.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="52" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_16.java">
+      <flaw line="45" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_17.java">
+      <flaw line="38" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="46" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_21.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_22a.java">
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_31.java">
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="46" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_41.java">
+      <flaw line="45" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_42.java">
+      <flaw line="46" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_45.java">
+      <flaw line="50" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_51a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_52a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_52b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_53a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_53b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_53c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_54a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_54b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_54c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_54d.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_61a.java">
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_66a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_67a.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_68a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_71a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_72a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_73a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_74a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_75a.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_81_bad.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_81_base.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_81_goodB2G.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_81_goodG2B.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addCookieServlet_81a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_01.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="33" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_02.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="46" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_03.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="46" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_04.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="41" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_05.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="41" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_06.java">
+      <flaw line="39" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="51" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_07.java">
+      <flaw line="39" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="51" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_08.java">
+      <flaw line="47" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_09.java">
+      <flaw line="46" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_10.java">
+      <flaw line="46" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_11.java">
+      <flaw line="46" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_12.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="47" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_13.java">
+      <flaw line="46" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_14.java">
+      <flaw line="46" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_15.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_16.java">
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="42" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_17.java">
+      <flaw line="38" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="43" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_21.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_22a.java">
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_31.java">
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="43" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_41.java">
+      <flaw line="44" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_42.java">
+      <flaw line="43" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_45.java">
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_51a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_52a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_52b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_53a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_53b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_53c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_54a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_54b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_54c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_54d.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_61a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_66a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_67a.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_68a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_71a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_72a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_73a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_74a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_75a.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_81_bad.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_81_base.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_81_goodB2G.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_81_goodG2B.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_addHeaderServlet_81a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_01.java">
+      <flaw line="33" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="38" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_02.java">
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_03.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_04.java">
+      <flaw line="41" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_05.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="41" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_06.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="39" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_07.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="39" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_08.java">
+      <flaw line="47" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="61" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_09.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_10.java">
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_11.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_12.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_13.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_14.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_15.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="51" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_16.java">
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="44" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_17.java">
+      <flaw line="45" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="38" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_21.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_22a.java">
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_31.java">
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="45" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_41.java">
+      <flaw line="44" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_42.java">
+      <flaw line="45" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_45.java">
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_51a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_52a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_52b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_53a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_53b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_53c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_54a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_54b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_54c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_54d.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_61a.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_66a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_67a.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_68a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_71a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_72a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_73a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_74a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_75a.java">
+      <flaw line="36" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_81_bad.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_81_base.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_81_goodB2G.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_81_goodG2B.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__Environment_setHeaderServlet_81a.java">
+      <flaw line="31" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_01.java">
+      <flaw line="107" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_02.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_03.java">
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_04.java">
+      <flaw line="62" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="122" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_05.java">
+      <flaw line="62" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="122" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_06.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="120" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_07.java">
+      <flaw line="120" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_08.java">
+      <flaw line="68" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="128" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_09.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_10.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_11.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_12.java">
+      <flaw line="116" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_13.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_14.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_15.java">
+      <flaw line="118" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="57" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_16.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="111" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_17.java">
+      <flaw line="61" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_21.java">
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_22a.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_31.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_41.java">
+      <flaw line="68" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_42.java">
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_45.java">
+      <flaw line="73" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_51a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_52a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_52b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_53a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_53b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_53c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_54a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_54b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_54c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_54d.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_61a.java">
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_66a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_67a.java">
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_68a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_71a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_72a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_73a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_74a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_75a.java">
+      <flaw line="57" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_81_bad.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_81_base.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_81_goodB2G.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_81_goodG2B.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addCookieServlet_81a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_01.java">
+      <flaw line="104" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_02.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="112" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_03.java">
+      <flaw line="112" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_04.java">
+      <flaw line="62" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="119" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_05.java">
+      <flaw line="62" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="119" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_06.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="117" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_07.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="117" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_08.java">
+      <flaw line="68" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="125" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_09.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="112" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_10.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="112" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_11.java">
+      <flaw line="112" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_12.java">
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_13.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="112" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_14.java">
+      <flaw line="112" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_15.java">
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="57" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_16.java">
+      <flaw line="108" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_17.java">
+      <flaw line="61" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="111" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_21.java">
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_22a.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_31.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="111" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_41.java">
+      <flaw line="67" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_42.java">
+      <flaw line="111" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_45.java">
+      <flaw line="72" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_51a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_52a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_52b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_53a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_53b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_53c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_54a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_54b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_54c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_54d.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_61a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_66a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_67a.java">
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_68a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_71a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_72a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_73a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_74a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_75a.java">
+      <flaw line="57" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_81_bad.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_81_base.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_81_goodB2G.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_81_goodG2B.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_addHeaderServlet_81a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_01.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="106" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_02.java">
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_03.java">
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_04.java">
+      <flaw line="62" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="121" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_05.java">
+      <flaw line="62" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="121" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_06.java">
+      <flaw line="119" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_07.java">
+      <flaw line="119" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_08.java">
+      <flaw line="68" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="127" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_09.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_10.java">
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_11.java">
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_12.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_13.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_14.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_15.java">
+      <flaw line="57" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="117" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_16.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="110" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_17.java">
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="61" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_21.java">
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_22a.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_31.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_41.java">
+      <flaw line="67" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_42.java">
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_45.java">
+      <flaw line="72" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_51a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_52a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_52b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_53a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_53b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_53c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_54a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_54b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_54c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_54d.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_61a.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_66a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_67a.java">
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_68a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_71a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_72a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_73a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_74a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_75a.java">
+      <flaw line="57" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_81_bad.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_81_base.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_81_goodB2G.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_81_goodG2B.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__File_setHeaderServlet_81a.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_01.java">
+      <flaw line="57" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="109" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_02.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_03.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_04.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="121" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_05.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="121" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_06.java">
+      <flaw line="119" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_07.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="119" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_08.java">
+      <flaw line="127" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="66" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_09.java">
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_10.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_11.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_12.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_13.java">
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_14.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_15.java">
+      <flaw line="117" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_16.java">
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="110" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_17.java">
+      <flaw line="116" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="62" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_21.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_22a.java">
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_31.java">
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="116" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_41.java">
+      <flaw line="69" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_42.java">
+      <flaw line="116" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_45.java">
+      <flaw line="74" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_51a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_52a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_52b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_53a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_53b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_53c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_54a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_54b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_54c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_54d.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_61a.java">
+      <flaw line="35" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_66a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_67a.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_68a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_71a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_72a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_73a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_74a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_75a.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_81_bad.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_81_base.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_81_goodB2G.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_81_goodG2B.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addCookieServlet_81a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_01.java">
+      <flaw line="57" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="106" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_02.java">
+      <flaw line="111" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_03.java">
+      <flaw line="111" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_04.java">
+      <flaw line="118" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_05.java">
+      <flaw line="118" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_06.java">
+      <flaw line="116" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_07.java">
+      <flaw line="116" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_08.java">
+      <flaw line="66" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="124" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_09.java">
+      <flaw line="111" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_10.java">
+      <flaw line="111" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_11.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="111" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_12.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="112" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_13.java">
+      <flaw line="111" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_14.java">
+      <flaw line="111" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_15.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_16.java">
+      <flaw line="107" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_17.java">
+      <flaw line="62" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_21.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_22a.java">
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_31.java">
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_41.java">
+      <flaw line="68" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_42.java">
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_45.java">
+      <flaw line="73" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_51a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_52a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_52b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_53a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_53b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_53c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_54a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_54b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_54c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_54d.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_61a.java">
+      <flaw line="32" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_66a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_67a.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_68a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_71a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_72a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_73a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_74a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_75a.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_81_bad.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_81_base.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_81_goodB2G.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_81_goodG2B.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_addHeaderServlet_81a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_01.java">
+      <flaw line="108" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="57" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_02.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_03.java">
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_04.java">
+      <flaw line="120" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_05.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="120" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_06.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="118" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_07.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="118" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_08.java">
+      <flaw line="66" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="126" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_09.java">
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_10.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_11.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_12.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="114" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_13.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_14.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="113" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_15.java">
+      <flaw line="116" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_16.java">
+      <flaw line="109" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="54" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_17.java">
+      <flaw line="62" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_21.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_22a.java">
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_31.java">
+      <flaw line="59" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_41.java">
+      <flaw line="68" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_42.java">
+      <flaw line="115" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_45.java">
+      <flaw line="73" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_51a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_52a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_52b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_52c.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_53a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_53b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_53c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_53d.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_54a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_54b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_54c.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_54d.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_54e.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_61a.java">
+      <flaw line="34" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_61b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_66a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_66b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_67a.java">
+      <flaw line="60" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_67b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_68a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_68b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_71a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_71b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_72a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_72b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_73a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_73b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_74a.java">
+      <flaw line="56" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_74b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_75a.java">
+      <flaw line="58" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_75b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_81_bad.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_81_base.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_81_goodB2G.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_81_goodG2B.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__connect_tcp_setHeaderServlet_81a.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_01.java">
+      <flaw line="50" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="89" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_02.java">
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="96" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_03.java">
+      <flaw line="96" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_04.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="103" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_05.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="103" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_06.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="101" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_07.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="101" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_08.java">
+      <flaw line="61" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="109" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_09.java">
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="96" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_10.java">
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="96" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_11.java">
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="96" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_12.java">
+      <flaw line="97" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_13.java">
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="96" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_14.java">
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="96" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_15.java">
+      <flaw line="50" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="99" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_16.java">
+      <flaw line="49" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="92" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_17.java">
+      <flaw line="55" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="96" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_21.java">
+      <flaw line="53" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_22a.java">
+      <flaw line="52" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_22b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_31.java">
+      <flaw line="96" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+      <flaw line="52" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_41.java">
+      <flaw line="62" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_42.java">
+      <flaw line="96" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_45.java">
+      <flaw line="67" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_51a.java">
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_51b.java"/>
+  </testcase>
+<testcase>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_52a.java">
+      <flaw line="48" name="CWE-113: Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting')"/>
+    </file>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_52b.java"/>
+    <file path="CWE113_HTTP_Response_Splitting__console_readLine_addCookieServlet_52c.java"/>
+  </testcase>
+</container>
